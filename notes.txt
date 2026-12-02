@@ -1,0 +1,39 @@
+1) GitHub
+
+2) Docker
+
+3) Jenkins
+
+4) Virtual Server (EC2) (AWS)
+
+GitHub
+******
+    Code collabration tool
+    Repository
+
+Docker
+******
+    Docker image contains 
+    1) Coding files
+    2) libraries
+    3) Infra
+
+    Docker image able to run in all OS
+
+    we will develop Docker Images with the help "Dockerfile"
+
+    Docker Hub, able to maintain "Docker Images"
+
+Jenkins
+*******
+    Jenkins is used to create the Pipeline
+    Jenkinsfile is the Configuration file
+
+
+Step 1.
+    create the github repo
+
+            repo url : https://github.com/toolsknowledge/fastapi-pipeline.git
+
+
+
