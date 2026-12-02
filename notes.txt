@@ -62,6 +62,34 @@ Step 2.
     > git push
 
 
+Step 3.
+    create EC2 server (new laptop) (rantal) (hourly) (AWS)
+
+    EC2
+    ***
+
+    instance name : fastapi-server
+
+    OS: ubuntu
+
+    instance type : t2.medium (fast output)
+
+    HDD : 50GB
+
+    create new keypair : fastapi
+
+    Note : fastapi.pem file will download automatically
+    (Authentication)
+
+    Note: Instance State -- Stop Server
+
+
+Step 4
+
+
+            
+
+
 
 
 
