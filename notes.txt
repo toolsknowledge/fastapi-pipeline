@@ -36,4 +36,34 @@ Step 1.
             repo url : https://github.com/toolsknowledge/fastapi-pipeline.git
 
 
+Commands
+********
+> git init
+
+> git config --global user.name "Swami"
+
+> git config --global user.email "vikas.swami@gmail.com"
+
+> git add .
+
+> git commit -m "repo ready"
+
+> git remote add origin https://github.com/.......
+
+> git push -u origin main
+
+
+Step 2.
+    create .gitignore file
+
+
+    > git add .
+    > git commit -m "gitignore file created"
+    > git push
+
+
+
+
+
+
 
